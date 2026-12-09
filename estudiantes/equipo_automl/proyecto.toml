@@ -1,6 +1,6 @@
 # Los datos del proyecto. El check del PR lo revisa.
-estado = "propuesta"   # "entrega" en el segundo pull request
+estado = "entrega"
 titulo = "AutoML Harness: redes neuronales sin data leakage"
 tema = "Harness web que prepara datos, entrena y evalúa redes PyTorch con Auto-Train y un asistente LLM local; usa aprendizaje de máquina y aprendizaje profundo"
 equipo = ["IkerAb", "ptMocte", "reginacortes"]
-demo = ""              # en la entrega: "no aplica" (harness en contenedor) o una URL
+demo = "no aplica"     # harness que corre en contenedor: docker compose up --build

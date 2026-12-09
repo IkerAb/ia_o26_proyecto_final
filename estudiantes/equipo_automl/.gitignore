@@ -7,4 +7,13 @@ modelos/
 .env.*
 !.env.example
 
-# Agrega aquí lo tuyo (resultados, cachés, etc.)
+# Modelos entrenados, historial local y cachés
+*.pt
+checkpoints/biblioteca/
+resultados/historial_corridas.json
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.gradio/
+.DS_Store

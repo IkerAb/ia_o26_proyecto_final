@@ -1,5 +1,10 @@
-.env
-datos/
-modelos/
-.git
+.venv/
 __pycache__/
+**/__pycache__/
+.pytest_cache/
+.gradio/
+checkpoints/*.pt
+checkpoints/biblioteca/
+resultados/historial_corridas.json
+*.pyc
+.DS_Store
